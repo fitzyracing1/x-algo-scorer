@@ -10,9 +10,9 @@
 
 source:
   repo: https://github.com/xai-org/x-algorithm
-  commit: 30647a85a20cbdd114169beb9973680c4dc4f401
-  commit_date: "2026-11-14"
-  synced_at: "2026-11-15"
+  commit: 706805eb64838b32149655d53aad106794f71122
+  commit_date: "2026-12-18"
+  synced_at: "2026-12-19"
   files:
     - home-mixer/params/param.rs   # engagement weights, VMRanker* switches
     - vm-ranker/params.rs          # Dpp* switches
@@ -67,7 +67,7 @@ weights:
     param: rust_home_mixer_share_via_dm_weight
     file: home-mixer/params/param.rs
   share_via_copy_link:
-    value: 0.0
+    value: 20.0
     param: rust_home_mixer_share_via_copy_link_weight
     file: home-mixer/params/param.rs
   dwell:
@@ -75,7 +75,7 @@ weights:
     param: rust_home_mixer_dwell_weight
     file: home-mixer/params/param.rs
   quote:
-    value: 5.0
+    value: 7.0
     param: rust_home_mixer_quote_weight
     file: home-mixer/params/param.rs
   quoted_click:
@@ -91,11 +91,11 @@ weights:
     param: rust_home_mixer_follow_author_weight
     file: home-mixer/params/param.rs
   post_unexplored:
-    value: 0.015
+    value: 0.02
     param: rust_home_mixer_post_unexplored_weight
     file: home-mixer/params/param.rs
   post_video:
-    value: 0.0
+    value: 25.0
     param: rust_home_mixer_post_video_weight
     file: home-mixer/params/param.rs
   grok_analyze:
@@ -111,7 +111,7 @@ weights:
     param: rust_home_mixer_cont_click_dwell_time_weight
     file: home-mixer/params/param.rs
   not_interested:
-    value: -53.07
+    value: -61.8
     param: rust_home_mixer_not_interested_weight
     file: home-mixer/params/param.rs
   block_author:
@@ -183,11 +183,11 @@ switches:
     file: vm-ranker/params.rs
     note: "0 maps to window=None in vm-ranker/scoring/mod.rs, disabling the sliding-window DPP path"
   dpp_window_half_distance:
-    value: 0.0
+    value: 2.5
     param: rust_home_mixer_vm_ranker_dpp_window_half_distance
     file: vm-ranker/params.rs
   vm_ranker_send_dpp_history:
-    value: true
+    value: false
     param: rust_home_mixer_vm_ranker_send_dpp_history
     file: home-mixer/params/param.rs
     note: "flipped false -> true in commit 30647a8 (2026-11-14); introduced false in 590f392 (2026-11-13)"
